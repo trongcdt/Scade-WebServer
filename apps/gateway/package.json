@@ -1,0 +1,23 @@
+{
+  "name": "@scada/gateway",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/main.js",
+  "scripts": {
+    "dev": "ts-node-dev src/main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "latest",
+    "socket.io": "latest",
+    "dotenv": "latest",
+    "node-snap7": "latest",
+    "@scada/shared-types": "*"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "@types/node": "latest",
+    "ts-node-dev": "latest"
+  }
+}

@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  scada-gateway:
+    build:
+      context: .
+      dockerfile: apps/gateway/Dockerfile
+    container_name: scada-gateway
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    env_file:
+      - ./apps/gateway/.env
+    volumes:
+      - ./apps/gateway/logs:/app/logs
+    networks:
+      - scada-net
+
+networks:
+  scada-net:
+    driver: bridge
